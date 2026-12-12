@@ -1,0 +1,4 @@
+Sample,Original_Lane,Total_IntDen,Target_IntDen,Target_Percent,Percentage,Total_Protein_mg_mL,Estimated_Target_mg_mL,Lysate_uL
+A,1,1000,300,30,30%,5,1.5,66.6667
+B,2,1000,500,50,50%,4,2,50
+C,4,1000,200,20,20%,5,1,100
